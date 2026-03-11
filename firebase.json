@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "next-js-firebase--jpaction-20a49",
     "public": "out",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
   }
